@@ -706,3 +706,119 @@ small{ opacity:.9; }
     line-height:1.02;
   }
 }
+
+/* ================= MELHORIAS 2026 ================= */
+.hero__sub{
+  margin:14px 0 0;
+  color:rgba(11,18,32,.74);
+  line-height:1.65;
+  font-size:1.05rem;
+  max-width:56ch;
+}
+
+/* Especialidades e odontologia agora são links para o WhatsApp */
+a.mini-card{ display:flex; align-items:center; justify-content:center; cursor:pointer; }
+a.mini-card:focus-visible{ outline:3px solid var(--c2); outline-offset:3px; }
+
+/* Equipe */
+.team-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap:16px;
+}
+.team-card{
+  display:block;
+  text-align:center;
+  padding:20px 14px 18px;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.team-card:hover{ transform:translateY(-3px); box-shadow:0 22px 54px rgba(2,6,23,.16); }
+.team-card img{
+  width:118px; height:118px;
+  border-radius:999px;
+  object-fit:cover;
+  margin:0 auto 12px;
+  border:4px solid #e8f6fb;
+}
+.team-card b{ display:block; line-height:1.25; }
+.team-card .tag{
+  display:inline-block;
+  margin-top:8px;
+  padding:4px 12px;
+  border-radius:999px;
+  background:linear-gradient(135deg,var(--c1),var(--c2));
+  color:#fff;
+  font-size:.8rem;
+  font-weight:800;
+}
+.team-card .go{ display:block; margin-top:10px; color:#16a34a; font-weight:800; font-size:.85rem; }
+
+/* Formas de atendimento */
+.benefit-list--pay li{ align-items:flex-start; }
+.benefit-list--pay .dot{ margin-top:7px; flex:none; }
+.benefit-list--pay small{ font-weight:600; opacity:.85; line-height:1.55; }
+
+/* 3 passos */
+.steps{ margin:14px 0 18px; padding:0; list-style:none; counter-reset:p; display:grid; gap:14px; }
+.steps li{ counter-increment:p; display:grid; grid-template-columns:40px 1fr; column-gap:12px; }
+.steps li::before{
+  content:counter(p);
+  grid-row:span 2;
+  width:40px; height:40px; border-radius:999px;
+  display:grid; place-items:center;
+  background:linear-gradient(135deg,var(--c1),var(--c2));
+  font-weight:900;
+}
+.steps span{ opacity:.85; font-size:.92rem; }
+
+/* Avaliações Google */
+.google-link{ display:inline-block; margin-top:18px; font-weight:800; color:var(--c1); }
+
+/* FAQ */
+.faq{ display:grid; gap:10px; max-width:860px; }
+.faq details{
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:#fff;
+  padding:0 18px;
+  box-shadow:var(--shadowSoft);
+}
+.faq summary{
+  cursor:pointer;
+  list-style:none;
+  font-weight:800;
+  padding:16px 0;
+  display:flex; justify-content:space-between; gap:14px;
+}
+.faq summary::-webkit-details-marker{ display:none; }
+.faq summary::after{ content:"+"; color:var(--c1); font-size:1.4rem; line-height:1; }
+.faq details[open] summary::after{ content:"–"; }
+.faq p{ margin:0 0 16px; color:rgba(11,18,32,.75); line-height:1.65; }
+
+/* Responsável técnico */
+.footer__rt{ font-weight:700; opacity:.9; }
+
+/* Botão flutuante do WhatsApp */
+.wa-float{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  z-index:60;
+  width:62px; height:62px;
+  border-radius:999px;
+  background:#25d366;
+  display:grid; place-items:center;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.wa-float img{ width:34px; height:34px; }
+.to-top{ bottom:92px; }
+
+@media (max-width:520px){
+  .team-grid{ grid-template-columns: repeat(2, minmax(0,1fr)); gap:12px; }
+  .team-card img{ width:92px; height:92px; }
+  .odontologia-grid{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (prefers-reduced-motion:reduce){
+  .team-card, .mini-card{ transition:none; }
+}
+@media (min-width:521px){ .odontologia-grid{ grid-template-columns: repeat(3, minmax(0,1fr)); } }

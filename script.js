@@ -1,5 +1,5 @@
 // TROQUE AQUI: 55 + DDD + número (somente números)
-// Ex: (37) 99868-7629 -> 5537998687629
+// WhatsApp da ClinMed: (37) 98408-0067 -> 5537984080067
 const PHONE = "5537984080067";
 const CLINIC = "ClinMed";
 
@@ -143,12 +143,70 @@ function setupToTop() {
   btn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 }
 
+// Botões com mensagem própria (especialidades, exames, odontologia, equipe)
+function setDataWaLinks(root = document) {
+  root.querySelectorAll("[data-wa]").forEach((el) => {
+    el.href = waLink(el.dataset.wa);
+    el.target = "_blank";
+    el.rel = "noreferrer";
+  });
+}
+
+// Equipe: [foto, nome, especialidade]
+// Para trocar/adicionar, edite esta lista e coloque a foto em assets/img/ (prefixo equipe_)
+const TEAM = [
+  ["p_dd34aa36", "Dr. Wendel", "Cardiologista"],
+  ["p_73792d15", "Dra. Mayra Martins Palotti", "Nefrologista"],
+  ["p_b0931e26", "Dra. Alice Hoffmann", "Ginecologista"],
+  ["p_7dbcf999", "Dra. Gabriela Moreira", "Oftalmologista"],
+  ["p_33e14e55", "Dr. Gabriel Andrade", "Urologista"],
+  ["p_3b0a8ba2", "Dr. Lucas Freitas Pereira de Souza", "Endocrinologista"],
+  ["p_6e47ffb4", "Dra. Dayana Gomes de Andrade", "Dermatologista"],
+  ["p_a536b985", "Dra. Laila Miyuki Sato", "Dermatologista"],
+  ["p_ffec9f43", "Dra. Camila Coelho Bittencourt Quites", "Reumatologista"],
+  ["p_cc8531a5", "Dra. Bárbara Loureiro Lima", "Pneumologista"],
+  ["p_0cb8dc63", "Dr. Marcus Vinícius", "Otorrinolaringologista"],
+  ["p_a20d786a", "Dra. Isabelly Dal Santos", "Pediatra"],
+  ["b10", "Dra. Marina", "Pediatra"],
+  ["b11", "Dr. Max", "Gastroenterologista"],
+  ["b12", "Dr. Matheus", "Ortopedista"],
+  ["b13", "Dra. Yoná", "Geriatra"],
+  ["b14", "Dra. Janaina", "Angiologista"],
+  ["b15", "Dr. Samuel", "Psiquiatra"],
+  ["p_1c50248a", "Gabriela Chaves", "Nutricionista"],
+  ["b9", "Dra. Joice", "Dentista"],
+];
+
+function setupTeam() {
+  const grid = document.getElementById("teamGrid");
+  if (!grid) return;
+  TEAM.forEach(([img, name, spec]) => {
+    const a = document.createElement("a");
+    a.className = "team-card card reveal";
+    a.dataset.wa = `Olá! Quero agendar com ${name} (${spec}) na ${CLINIC}.`;
+    const pic = document.createElement("img");
+    pic.src = `assets/img/equipe_${img}.jpg`;
+    pic.alt = name;
+    pic.loading = "lazy";
+    const b = document.createElement("b");
+    b.textContent = name;
+    const tag = document.createElement("span");
+    tag.className = "tag";
+    tag.textContent = spec;
+    const go = document.createElement("span");
+    go.className = "go";
+    go.textContent = "Agendar no WhatsApp";
+    a.append(pic, b, tag, go);
+    grid.appendChild(a);
+  });
+}
+
 // INIT
+setupTeam();
 setWhatsLinks();
+setDataWaLinks();
 setupLeadForm();
 setupMenu();
 setupYear();
 setupReveal();
 setupToTop();
-
-

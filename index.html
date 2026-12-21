@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ClinMed | Clínica Multimédica</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png">
-  <meta name="description" content="ClinMed: atendimento humanizado, estrutura moderna e agendamento rápido pelo WhatsApp." />
+  <meta name="description" content="ClinMed Pará de Minas: médicos de mais de 20 especialidades, dentistas e exames no mesmo lugar. Atendemos particular, Cartão BD Saúde+ e convênios. Agende pelo WhatsApp." />
 
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -32,13 +32,13 @@
 
       <nav class="nav" aria-label="Menu principal">
         <ul class="nav__list" id="menu">
-          <li><a href="#sobre">Sobre</a></li>
           <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#equipe">Equipe</a></li>
           <li><a href="#odontologia">Odontologia</a></li>
-          <li><a href="#beneficios">Benefícios</a></li>
+          <li><a href="#beneficios">Atendimento</a></li>
           <li><a href="#feedbacks">Feedbacks</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
           <li><a href="#localizacao">Localização</a></li>
-          <li><a href="#contato">Contato</a></li>
         </ul>
       </nav>
 
@@ -63,9 +63,11 @@
       <div class="container hero__grid">
         <div class="hero__text reveal">
           <h1 class="hero__title">
-           <span class="title-accent hero-no-break">Saúde e bem&#8209;estar</span>
-            <span class="hero__title-line">para você e sua família</span>
+           <span class="title-accent">Médico, dentista e exames</span>
+            <span class="hero__title-line">no mesmo lugar, em Pará de Minas</span>
           </h1>
+
+          <p class="hero__sub">Mais de 20 especialidades médicas, odontologia completa, ultrassom e exames laboratoriais. Atendemos particular, clientes do Cartão BD Saúde+ e convênios.</p>
 
           <div class="hero__actions">
             <a class="btn btn--primary" id="whatsHero" href="#" target="_blank" rel="noreferrer">
@@ -77,16 +79,16 @@
 
           <div class="hero__stats" aria-label="Destaques">
             <div class="stat">
-              <div class="stat__k">Agendamento</div>
-              <div class="stat__v">Rápido e organizado</div>
+              <div class="stat__k">Horário</div>
+              <div class="stat__v">Seg a sex, 7h às 18h</div>
             </div>
             <div class="stat">
-              <div class="stat__k">Atendimento</div>
-              <div class="stat__v">Humanizado</div>
+              <div class="stat__k">Exames</div>
+              <div class="stat__v">Coleta no local</div>
             </div>
             <div class="stat">
-              <div class="stat__k">Suporte</div>
-              <div class="stat__v">WhatsApp</div>
+              <div class="stat__k">Atendemos</div>
+              <div class="stat__v">Particular, BD Saúde+ e convênios</div>
             </div>
           </div>
         </div>
@@ -96,46 +98,10 @@
           <div class="banner" id="banner">
             <img
               src="assets/img/banner.jpg"
-              alt="ClinMed"
+              alt="Clínica ClinMed em Pará de Minas"
               class="banner__img"
               onerror="this.style.display='none'; document.getElementById('banner').classList.add('banner--empty');"
             />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SOBRE -->
-    <section class="section" id="sobre">
-      <div class="container">
-        <div class="section__head reveal">
-          <h2>Sobre a <span class="accent">ClinMed</span></h2>
-          <p class="lead">
-            Cuidado completo com foco em acolhimento, organização e excelência — com uma experiência simples e clara para o paciente.
-          </p>
-        </div>
-
-        <div class="about-grid" aria-label="Missão, Visão e Valores">
-          <div class="about-card card reveal">
-            <div class="about-badge">🎯</div>
-            <div>
-              <h3>Missão</h3>
-              <p>Entregar saúde com qualidade, respeito e agilidade, facilitando o acesso ao cuidado.</p>
-            </div>
-          </div>
-          <div class="about-card card reveal">
-            <div class="about-badge">🏥</div>
-            <div>
-              <h3>Visão</h3>
-              <p>Ser referência regional em atendimento humanizado, estrutura moderna e confiança.</p>
-            </div>
-          </div>
-          <div class="about-card card reveal">
-            <div class="about-badge">🤝</div>
-            <div>
-              <h3>Valores</h3>
-              <p>Ética, empatia, clareza, compromisso e excelência no atendimento.</p>
-            </div>
           </div>
         </div>
       </div>
@@ -146,35 +112,35 @@
       <div class="container">
         <div class="section__head reveal">
           <h2>Nossas <span class="accent">Especialidades</span></h2>
-          <p class="lead">Atendimento multidisciplinar para cuidar de você em todas as fases da vida.</p>
+          <p class="lead">Toque na especialidade ou no exame para agendar direto pelo WhatsApp, com a mensagem já escrita.</p>
         </div>
 
-        <!-- ✅ SUBSTITUÍDO AQUI: lista nova + grid responsivo -->
         <div class="especialidades-grid" aria-label="Especialidades">
-          <div class="mini-card card reveal">Angiologia</div>
-          <div class="mini-card card reveal">Cardiologia</div>
-          <div class="mini-card card reveal">Clínico Geral</div>
-          <div class="mini-card card reveal">Dermatologia</div>
-
-          <div class="mini-card card reveal">Endocrinologia</div>
-          <div class="mini-card card reveal">Gastroenterologia</div>
-          <div class="mini-card card reveal">Ginecologia</div>
-          <div class="mini-card card reveal">Nefrologia</div>
-
-          <div class="mini-card card reveal">Neurologia</div>
-          <div class="mini-card card reveal">Nutricionista</div>
-          <div class="mini-card card reveal">Oftalmologia</div>
-          <div class="mini-card card reveal">Ortopedia</div>
-
-          <div class="mini-card card reveal">Otorrinolaringologia</div>
-          <div class="mini-card card reveal">Pediatria</div>
-          <div class="mini-card card reveal">Psicologia</div>
-          <div class="mini-card card reveal">Urologia</div>
-
-          <div class="mini-card card reveal">Odontologia</div>
-          <div class="mini-card card reveal">Ultrassom</div>
-          <div class="mini-card card reveal">Eletrocardiograma</div>
-          <div class="mini-card card reveal">Exames Laboratoriais</div>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Angiologia na ClinMed.">Angiologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Cardiologia na ClinMed.">Cardiologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Clínico Geral na ClinMed.">Clínico Geral</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Dermatologia na ClinMed.">Dermatologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Endocrinologia na ClinMed.">Endocrinologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Gastroenterologia na ClinMed.">Gastroenterologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Geriatria na ClinMed.">Geriatria</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Ginecologia na ClinMed.">Ginecologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Nefrologia na ClinMed.">Nefrologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Neurologia na ClinMed.">Neurologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Nutrição na ClinMed.">Nutrição</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Oftalmologia na ClinMed.">Oftalmologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Ortopedia na ClinMed.">Ortopedia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Otorrinolaringologia na ClinMed.">Otorrinolaringologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Pediatria na ClinMed.">Pediatria</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Pneumologia na ClinMed.">Pneumologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Psicologia na ClinMed.">Psicologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Psiquiatria na ClinMed.">Psiquiatria</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Reumatologia na ClinMed.">Reumatologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma consulta de Urologia na ClinMed.">Urologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma avaliação odontológica na ClinMed.">Odontologia</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar exame de Ultrassom na ClinMed.">Ultrassom</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar exame de Eletrocardiograma na ClinMed.">Eletrocardiograma</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar exame de Ecocardiograma e Holter na ClinMed.">Ecocardiograma e Holter</a>
+          <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar exame de Exames Laboratoriais na ClinMed.">Exames Laboratoriais</a>
         </div>
 
         <div class="cta-strip card reveal">
@@ -190,8 +156,19 @@
       </div>
     </section>
 
+    <!-- EQUIPE -->
+    <section class="section" id="equipe">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Conheça nossa <span class="accent">equipe</span></h2>
+          <p class="lead">Toque no profissional para agendar pelo WhatsApp.</p>
+        </div>
+        <div class="team-grid" id="teamGrid" aria-label="Equipe ClinMed"></div>
+      </div>
+    </section>
+
     <!-- ODONTOLOGIA -->
-    <section class="section" id="odontologia">
+    <section class="section section--soft" id="odontologia">
   <div class="container">
     <div class="section__head reveal">
       <h2>Área de <span class="accent">Odontologia</span></h2>
@@ -224,11 +201,12 @@
     </div>
 
     <div class="odontologia-grid">
-      <div class="mini-card card reveal">Prótese</div>
-      <div class="mini-card card reveal">Implantes</div>
-      <div class="mini-card card reveal">Odontopediatria</div>
-      <div class="mini-card card reveal">Ortodontia</div>
-      <div class="mini-card card reveal">Clínica Geral</div>
+            <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma avaliação de Prótese (odontologia) na ClinMed.">Prótese</a>
+            <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma avaliação de Implantes (odontologia) na ClinMed.">Implantes</a>
+            <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma avaliação de Ortodontia (odontologia) na ClinMed.">Ortodontia</a>
+            <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma avaliação de Clareamento dental (odontologia) na ClinMed.">Clareamento dental</a>
+            <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma avaliação de Odontopediatria (odontologia) na ClinMed.">Odontopediatria</a>
+            <a class="mini-card card reveal" href="#" data-wa="Olá! Quero agendar uma avaliação de Clínica Geral (odontologia) na ClinMed.">Clínica Geral</a>
     </div>
 
   </div>
@@ -239,51 +217,28 @@
       <div class="container benefits__grid">
         <div class="benefits__left reveal">
           <h2>
-            Benefícios que vão <span class="accent2">além da saúde</span>
-            com condições especiais.
+            Atendemos do jeito que é <span class="accent2">melhor para você</span>
           </h2>
 
-          <ul class="benefit-list">
-            <li><span class="dot"></span> Atendimento organizado e suporte rápido</li>
-            <li><span class="dot"></span> Acesso facilitado e experiência clara</li>
-            <li><span class="dot"></span> Mais qualidade de vida para a família</li>
-            <li><span class="dot"></span> Economia com serviços e cuidados</li>
+          <ul class="benefit-list benefit-list--pay">
+            <li><span class="dot"></span><span><b>Particular</b><br><small>Consultas e exames com agendamento rápido e atendimento pontual.</small></span></li>
+            <li><span class="dot"></span><span><b>Cartão BD Saúde+</b><br><small>Descontos especiais em consultas, exames e odontologia para clientes BD Saúde+.</small></span></li>
+            <li><span class="dot"></span><span><b>Convênios</b><br><small>Unimed, IPSM, Copasa, Cemig, Amil, USI Saúde, Sul América e outros. Consulte por especialidade.</small></span></li>
           </ul>
         </div>
 
         <div class="benefits__right reveal">
           <div class="form card">
-            <h3>Converse com nossa equipe</h3>
-            <p class="muted-on-dark">Preencha e clique em enviar. Abrimos o WhatsApp com a mensagem pronta.</p>
-
-            <form id="leadForm" class="form__grid">
-              <label>
-                <span>Seu nome</span>
-                <input id="leadName" type="text" placeholder="Seu nome" required />
-              </label>
-
-              <label>
-                <span>Telefone/WhatsApp</span>
-                <input id="leadPhone" type="tel" placeholder="(DD) 9XXXX-XXXX" required />
-              </label>
-
-              <label>
-                <span>Seu e-mail</span>
-                <input id="leadEmail" type="email" placeholder="seu@email.com" />
-              </label>
-
-              <label class="check">
-                <input id="agreeWa" type="checkbox" checked />
-                <span>Aceito receber contato pelo WhatsApp</span>
-              </label>
-
-              <button class="btn btn--primary btn--full" type="submit">
-                <img src="assets/img/whatsapp.png" alt="" class="btn__icon" />
-                Conversar com nossa equipe
-              </button>
-
-              <small class="muted-on-dark">*Este formulário não salva dados. Apenas abre o WhatsApp.</small>
-            </form>
+            <h3>Agende em 3 passos</h3>
+            <ol class="steps">
+              <li><b>Chame no WhatsApp</b><span>(37) 98408-0067, de segunda a sexta.</span></li>
+              <li><b>Escolha especialidade e horário</b><span>Nossa equipe mostra os horários disponíveis.</span></li>
+              <li><b>Seja atendido</b><span>Consulta, exames e retorno no mesmo endereço.</span></li>
+            </ol>
+            <a class="btn btn--primary btn--full" href="#" data-wa="Olá! Quero ver os horários disponíveis na ClinMed.">
+              <img src="assets/img/whatsapp.png" alt="" class="btn__icon" />
+              Ver horários no WhatsApp
+            </a>
           </div>
         </div>
       </div>
@@ -327,6 +282,63 @@
             <p class="fb__text">Profissionais atenciosos e estrutura ótima. Me senti bem acolhido.</p>
           </article>
         </div>
+
+        <a class="google-link reveal" href="https://www.google.com/maps/search/?api=1&query=Clinmed+Av.+Pres.+Vargas+164+Par%C3%A1+de+Minas" target="_blank" rel="noreferrer">Ver todas as avaliações no Google →</a>
+      </div>
+    </section>
+
+    <!-- DÚVIDAS FREQUENTES -->
+    <section class="section section--soft" id="duvidas">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Dúvidas <span class="accent">frequentes</span></h2>
+        </div>
+        <div class="faq reveal">
+          <details><summary>Como agendo uma consulta?</summary><p>Pelo WhatsApp (37) 98408-0067 ou pelo telefone (37) 3231-6020. Nossa equipe mostra os horários disponíveis e confirma tudo por mensagem.</p></details>
+          <details><summary>Vocês atendem convênio?</summary><p>Sim. Atendemos Unimed, IPSM, Copasa, Cemig, Amil, USI Saúde, Sul América e outros. Os convênios variam por profissional, então confirme pelo WhatsApp.</p></details>
+          <details><summary>Tenho o Cartão BD Saúde+. Tenho desconto?</summary><p>Sim. Clientes BD Saúde+ têm descontos especiais em consultas, exames e odontologia na ClinMed.</p></details>
+          <details><summary>Quais as formas de pagamento no particular?</summary><p>Fale com a equipe pelo WhatsApp para saber valores e formas de pagamento da especialidade que você precisa.</p></details>
+          <details><summary>Posso fazer os exames na própria clínica?</summary><p>Sim. Fazemos coleta de exames laboratoriais, ultrassom, eletrocardiograma, ecocardiograma e Holter no mesmo endereço.</p></details>
+          <details><summary>Atendem crianças?</summary><p>Sim. Temos pediatria e odontopediatria. Na oftalmologia, o atendimento é a partir de 6 anos.</p></details>
+          <details><summary>Qual o horário de funcionamento?</summary><p>De segunda a sexta, das 7h às 18h.</p></details>
+          <details><summary>Preciso de preparo para algum exame?</summary><p>Alguns exames pedem jejum ou preparo. Ao agendar, nossa equipe passa as orientações.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Sobre a <span class="accent">ClinMed</span></h2>
+          <p class="lead">
+            Cuidado completo com foco em acolhimento, organização e excelência — com uma experiência simples e clara para o paciente.
+          </p>
+        </div>
+
+        <div class="about-grid" aria-label="Missão, Visão e Valores">
+          <div class="about-card card reveal">
+            <div class="about-badge">🎯</div>
+            <div>
+              <h3>Missão</h3>
+              <p>Entregar saúde com qualidade, respeito e agilidade, facilitando o acesso ao cuidado.</p>
+            </div>
+          </div>
+          <div class="about-card card reveal">
+            <div class="about-badge">🏥</div>
+            <div>
+              <h3>Visão</h3>
+              <p>Ser referência regional em atendimento humanizado, estrutura moderna e confiança.</p>
+            </div>
+          </div>
+          <div class="about-card card reveal">
+            <div class="about-badge">🤝</div>
+            <div>
+              <h3>Valores</h3>
+              <p>Ética, empatia, clareza, compromisso e excelência no atendimento.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -335,7 +347,7 @@
       <div class="container">
         <div class="section__head reveal">
           <h2>Onde <span class="accent">estamos</span></h2>
-          <p class="lead">Av. Presidente Vargas, 164 — Centro — Pará de Minas/MG</p>
+          <p class="lead">Av. Presidente Vargas, 164 — Centro — Pará de Minas/MG<br>Segunda a sexta, das 7h às 18h · WhatsApp (37) 98408-0067 · Fixo (37) 3231-6020</p>
         </div>
 
         <div class="card reveal" style="padding:16px;">
@@ -389,16 +401,18 @@
           <p class="footer__text">
             A ClinMed é uma clínica multimédica com foco em acolhimento, organização e excelência no atendimento.
           </p>
+          <p class="footer__text footer__rt">Responsável técnico: Dr. Marcelo Mageste · CRM-MG 58822</p>
         </div>
 
         <div class="reveal">
           <h4>Links</h4>
           <a href="#inicio">Home</a>
-          <a href="#sobre">Sobre</a>
           <a href="#especialidades">Especialidades</a>
+          <a href="#equipe">Equipe</a>
           <a href="#odontologia">Odontologia</a>
-          <a href="#beneficios">Benefícios</a>
+          <a href="#beneficios">Atendimento</a>
           <a href="#feedbacks">Feedbacks</a>
+          <a href="#duvidas">Dúvidas</a>
           <a href="#localizacao">Localização</a>
         </div>
 
@@ -420,7 +434,7 @@
 
           <div class="frow">
             <img src="assets/img/whatsapp2.png" class="footer-icon" alt="WhatsApp">
-            <span>(37) 9 8408-0067 <span class="muted"></span></span>
+            <span>WhatsApp (37) 9 8408-0067<br>Fixo (37) 3231-6020</span>
           </div>
 
           <div class="frow">
@@ -449,18 +463,19 @@
 
         <div class="footer-bottom-right">
           Desenvolvido por
-          <a href="https://api.whatsapp.com/send/?phone=5537999891234&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" class="dev-link">
-            JPC DESIGN
-          </a>
+          <span class="dev-link">JPC DESIGN</span>
         </div>
       </div>
     </footer>
   </main>
+
+  <a class="wa-float" href="#" data-wa="Olá! Quero agendar um atendimento na ClinMed." target="_blank" rel="noreferrer" aria-label="Agendar pelo WhatsApp">
+    <img src="assets/img/whatsapp.png" alt="" />
+  </a>
 
   <button class="to-top" id="toTop" aria-label="Voltar ao topo">↑</button>
 
   <script src="script.js"></script>
 </body>
 </html>
-
 
