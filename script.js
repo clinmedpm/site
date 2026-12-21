@@ -245,7 +245,50 @@ function setupWhatsTracking() {
   });
 }
 
+// ===== AVISO DE COOKIES (LGPD) =====
+function setupCookies() {
+  const bar = document.getElementById("cookieBar");
+  if (!bar) return;
+  let saved = null;
+  try { saved = localStorage.getItem("cm_cookies"); } catch (e) {}
+  const save = (v) => { try { localStorage.setItem("cm_cookies", v); } catch (e) {} };
+  const show = () => { bar.hidden = false; };
+  const hide = () => { bar.hidden = true; };
+  if (!saved) show();
+
+  document.getElementById("cookieYes")?.addEventListener("click", () => {
+    save("aceito");
+    if (typeof window.gtag === "function") {
+      window.gtag("consent", "update", {
+        analytics_storage: "granted", ad_storage: "granted",
+        ad_user_data: "granted", ad_personalization: "granted",
+      });
+    }
+    if (typeof window.fbq === "function") {
+      window.fbq("consent", "grant");
+      window.fbq("track", "PageView");
+    }
+    hide();
+  });
+  document.getElementById("cookieNo")?.addEventListener("click", () => {
+    save("recusado");
+    if (typeof window.gtag === "function") {
+      window.gtag("consent", "update", {
+        analytics_storage: "denied", ad_storage: "denied",
+        ad_user_data: "denied", ad_personalization: "denied",
+      });
+    }
+    if (typeof window.fbq === "function") window.fbq("consent", "revoke");
+    hide();
+  });
+  document.getElementById("cookiePrefs")?.addEventListener("click", (e) => {
+    e.preventDefault();
+    show();
+  });
+}
+
 // INIT
+setupCookies();
 setupAnalytics();
 setupWhatsTracking();
 setWhatsLinks();

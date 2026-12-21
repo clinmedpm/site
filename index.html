@@ -16,6 +16,14 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    // LGPD: começa sem cookies de medição até o visitante aceitar
+    var cmConsent = null;
+    try { cmConsent = localStorage.getItem('cm_cookies'); } catch (e) {}
+    var cmOk = cmConsent === 'aceito' ? 'granted' : 'denied';
+    gtag('consent', 'default', {
+      analytics_storage: cmOk, ad_storage: cmOk,
+      ad_user_data: cmOk, ad_personalization: cmOk
+    });
     gtag('js', new Date());
     gtag('config', 'G-PW08R66XZ4');
   </script>
@@ -28,6 +36,7 @@
     n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
     t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
     document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    if (cmConsent !== 'aceito') fbq('consent', 'revoke');
     fbq('init', '1787124596278774');
     fbq('track', 'PageView');
   </script>
@@ -515,6 +524,7 @@
             A ClinMed é uma clínica multimédica com foco em acolhimento, organização e excelência no atendimento.
           </p>
           <p class="footer__text footer__rt">Responsável técnico: Dr. Marcelo Mageste · CRM-MG 58822</p>
+          <p class="footer__text"><a href="politica-de-privacidade.html">Política de Privacidade</a> · <a href="#" id="cookiePrefs">Preferências de cookies</a></p>
         </div>
 
         <div class="reveal">
@@ -581,6 +591,16 @@
       </div>
     </footer>
   </main>
+
+  <!-- Aviso de cookies (LGPD) -->
+  <div class="cookie-bar" id="cookieBar" role="dialog" aria-live="polite" aria-label="Aviso de cookies" hidden>
+    <p>Usamos cookies para medir as visitas e melhorar nossos anúncios. Nenhum dado de saúde é enviado.
+      Veja a <a href="politica-de-privacidade.html">Política de Privacidade</a>.</p>
+    <div class="cookie-bar__actions">
+      <button type="button" class="btn btn--soft" id="cookieNo">Recusar</button>
+      <button type="button" class="btn btn--primary" id="cookieYes">Aceitar</button>
+    </div>
+  </div>
 
   <a class="wa-float" href="https://wa.me/5537984080067?text=Ol%C3%A1%21%20Quero%20agendar%20um%20atendimento%20na%20ClinMed." target="_blank" rel="noreferrer" data-wa="Olá! Quero agendar um atendimento na ClinMed." target="_blank" rel="noreferrer" aria-label="Agendar pelo WhatsApp">
     <img src="assets/img/whatsapp.png" alt="" />
