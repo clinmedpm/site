@@ -1,0 +1,28 @@
+/* Páginas de especialidade (complementa styles.css) */
+.esp-wrap{ max-width:960px; }
+.esp-page .brand__logo{ max-height:48px; width:auto; }
+.esp-head-cta{ padding:10px 14px; font-weight:800; }
+.esp-hero{ padding:48px 0 40px; }
+.esp-hero h1{ margin:8px 0 14px; font-size:clamp(30px,4.2vw,48px); line-height:1.08; letter-spacing:-.6px; text-wrap:balance; }
+.esp-crumbs{ font-size:.92rem; color:var(--muted); }
+.esp-crumbs a{ color:var(--c1); font-weight:600; }
+.esp-facts{ margin:16px 0 0; font-weight:600; color:var(--ink); line-height:1.6; }
+.esp-ctas{ display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+.esp-ctas .btn{ font-weight:800; }
+.esp-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.esp-card{ padding:24px; }
+.esp-card h2, .esp-page main h2{ margin:0 0 14px; font-size:clamp(22px,2.4vw,30px); letter-spacing:-.3px; }
+.esp-list{ margin:0; padding-left:20px; line-height:1.75; color:rgba(11,18,32,.82); }
+.esp-note{ margin:16px 0 0; font-size:.88rem; color:var(--muted); }
+.esp-links{ display:flex; flex-wrap:wrap; gap:10px; }
+.esp-links a{ padding:9px 14px; border:1px solid var(--line); border-radius:999px; background:#fff; font-weight:600; color:var(--ink); }
+.esp-links a:hover{ border-color:var(--c1); color:var(--c1); }
+.esp-footer{ background:linear-gradient(180deg,var(--footerA),var(--footerB)); padding:32px 0 90px; }
+.esp-footer p{ margin:0 0 8px; line-height:1.6; opacity:.92; }
+.esp-footer a{ display:inline; padding:0; text-decoration:underline; }
+.esp-more{ margin-top:22px; }
+.esp-more h3{ margin:0 0 12px; font-size:1.1rem; }
+@media (max-width:760px){
+  .esp-grid{ grid-template-columns:1fr; }
+  .esp-head-cta{ font-size:.88rem; padding:9px 12px; }
+}
