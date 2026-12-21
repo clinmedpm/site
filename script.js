@@ -202,7 +202,8 @@ function setupTeam() {
 }
 
 // ===== MEDIÇÃO (Meta Pixel + Google Analytics) =====
-// Google Analytics: cole aqui o ID que começa com "G-" para ativar.
+// Google Analytics: a tag do Google (GTM-559TZNX2) já está no <head> do index.html.
+// Só preencha GA_ID se um dia trocar por um ID "G-".
 const GA_ID = "";
 
 function setupAnalytics() {
