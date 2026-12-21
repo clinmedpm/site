@@ -202,7 +202,6 @@ function setupTeam() {
 }
 
 // INIT
-setupTeam();
 setWhatsLinks();
 setDataWaLinks();
 setupLeadForm();
