@@ -202,8 +202,8 @@ function setupTeam() {
 }
 
 // ===== MEDIÇÃO (Meta Pixel + Google Analytics) =====
-// Google Analytics: a tag do Google (GTM-559TZNX2) já está no <head> do index.html.
-// Só preencha GA_ID se um dia trocar por um ID "G-".
+// Google Analytics (G-PW08R66XZ4): a tag já está no <head> do index.html.
+// Deixe GA_ID vazio para não carregar duas vezes.
 const GA_ID = "";
 
 function setupAnalytics() {
