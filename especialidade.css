@@ -26,3 +26,5 @@
   .esp-grid{ grid-template-columns:1fr; }
   .esp-head-cta{ font-size:.88rem; padding:9px 12px; }
 }
+.esp-read{ margin:0 0 18px; font-weight:600; }
+.esp-read a{ color:var(--c1); text-decoration:underline; }
