@@ -201,7 +201,52 @@ function setupTeam() {
   });
 }
 
+// ===== MEDIÇÃO (Meta Pixel + Google Analytics) =====
+// Google Analytics: cole aqui o ID que começa com "G-" para ativar.
+const GA_ID = "";
+
+function setupAnalytics() {
+  if (!GA_ID) return;
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag("js", new Date());
+  window.gtag("config", GA_ID);
+}
+
+// De onde veio o clique (sem nome de especialidade ou médico, para não
+// enviar dado de saúde às plataformas de anúncio)
+function clickOrigin(el) {
+  if (el.closest(".team-card")) return "equipe";
+  if (el.closest(".especialidades-grid")) return "especialidades";
+  if (el.closest(".odontologia-grid")) return "odontologia";
+  if (el.closest(".wa-float")) return "botao_flutuante";
+  if (el.closest(".hero")) return "topo";
+  if (el.closest(".header")) return "menu";
+  if (el.closest(".benefits")) return "atendimento";
+  if (el.closest("#localizacao")) return "localizacao";
+  if (el.closest(".footer")) return "rodape";
+  return "outro";
+}
+
+function setupWhatsTracking() {
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href*="wa.me"]');
+    if (!a) return;
+    const origem = clickOrigin(a);
+    if (typeof window.fbq === "function") window.fbq("track", "Contact");
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "clique_whatsapp", { origem });
+    }
+  });
+}
+
 // INIT
+setupAnalytics();
+setupWhatsTracking();
 setWhatsLinks();
 setDataWaLinks();
 setupLeadForm();
