@@ -867,11 +867,7 @@ a.mini-card:focus-visible{ outline:3px solid var(--c2); outline-offset:3px; }
   padding:46px 0;
 }
 .bd-band__grid{ display:grid; grid-template-columns:auto 1fr; gap:36px; align-items:center; }
-.bd-band__logo{
-  width:300px; height:auto;
-  -webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);
-          mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);
-}
+.bd-band__logo{ width:280px; height:auto; }
 .bd-band__eyebrow{
   display:inline-block; padding:5px 12px; border-radius:999px;
   background:#d4e83a; color:#0b2a5c; font-weight:900; font-size:.8rem; letter-spacing:.3px;

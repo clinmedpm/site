@@ -227,7 +227,7 @@ function clickOrigin(el) {
   if (el.closest(".wa-float")) return "botao_flutuante";
   if (el.closest(".hero")) return "topo";
   if (el.closest(".header")) return "menu";
-  if (el.closest(".bd-band")) return "bd_saude";
+  if (el.closest(".bd-band")) return el.href.includes("5537998687629") ? "bd_saude_conhecer" : "bd_saude";
   if (el.closest(".benefits")) return "atendimento";
   if (el.closest("#localizacao")) return "localizacao";
   if (el.closest(".footer")) return "rodape";
