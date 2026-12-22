@@ -236,6 +236,12 @@ function clickOrigin(el) {
 
 function setupWhatsTracking() {
   document.addEventListener("click", (e) => {
+    const t = e.target.closest('a[href^="tel:"]');
+    if (t) {
+      if (typeof window.fbq === "function") window.fbq("track", "Contact");
+      if (typeof window.gtag === "function") window.gtag("event", "clique_telefone", { origem: clickOrigin(t) });
+      return;
+    }
     const a = e.target.closest('a[href*="wa.me"]');
     if (!a) return;
     const origem = clickOrigin(a);
