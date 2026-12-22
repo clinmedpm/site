@@ -28,3 +28,5 @@
 }
 .esp-read{ margin:0 0 18px; font-weight:600; }
 .esp-read a{ color:var(--c1); text-decoration:underline; }
+.esp-conv{ justify-content:flex-start !important; margin-top:14px; }
+@media (max-width:520px){ .esp-ctas .btn{ width:100%; justify-content:center; } }

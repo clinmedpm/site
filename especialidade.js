@@ -3,11 +3,14 @@
   var pagina = (document.currentScript && document.currentScript.dataset.pagina) || "especialidade";
 
   document.addEventListener("click", function (e) {
+    var t = e.target.closest && e.target.closest('a[href^="tel:"]');
     var a = e.target.closest && e.target.closest('a[href*="wa.me"]');
-    if (!a) return;
+    if (!t && !a) return;
+    var el = t || a;
+    var origem = el.closest(".m-bar") ? "barra_fixa_especialidade" : "pagina_especialidade";
     if (typeof window.fbq === "function") window.fbq("track", "Contact");
     if (typeof window.gtag === "function") {
-      window.gtag("event", "clique_whatsapp", { origem: "pagina_especialidade", pagina: pagina });
+      window.gtag("event", t ? "clique_telefone" : "clique_whatsapp", { origem: origem, pagina: pagina });
     }
   });
 
