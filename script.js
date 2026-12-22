@@ -222,6 +222,7 @@ function setupAnalytics() {
 // enviar dado de saúde às plataformas de anúncio)
 function clickOrigin(el) {
   if (el.closest(".team-card")) return "equipe";
+  if (el.closest(".ex-grid")) return "exames";
   if (el.closest(".especialidades-grid")) return "especialidades";
   if (el.closest(".odontologia-grid")) return "odontologia";
   if (el.closest(".wa-float")) return "botao_flutuante";
